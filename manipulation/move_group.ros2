@@ -106,7 +106,7 @@ move_group:
           value: True
         "moveit_simple_controller_manager.controller_names":
           type: Array [String]
-          value: "['joint_trajectory_controller']"
+          value: ['joint_trajectory_controller']
         "moveit_simple_controller_manager.joint_trajectory_controller.action_ns":
           type: String
           value: "follow_joint_trajectory"
@@ -115,7 +115,7 @@ move_group:
           value: True
         "moveit_simple_controller_manager.joint_trajectory_controller.joints":
           type: Array [String]
-          value: "['shoulder_pan_joint', 'shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint']"
+          value: ['shoulder_pan_joint', 'shoulder_lift_joint', 'elbow_joint', 'wrist_1_joint', 'wrist_2_joint', 'wrist_3_joint']
         "moveit_simple_controller_manager.joint_trajectory_controller.type":
           type: String
           value: "FollowJointTrajectory"
@@ -124,7 +124,7 @@ move_group:
           value: 0.01
         "ompl.arm.planner_configs":
           type: Array [String]
-          value: "['SBLkConfigDefault', 'ESTkConfigDefault', 'LBKPIECEkConfigDefault', 'BKPIECEkConfigDefault', 'KPIECEkConfigDefault', 'RRTkConfigDefault', 'RRTConnectkConfigDefault', 'RRTstarkConfigDefault', 'TRRTkConfigDefault', 'PRMkConfigDefault', 'PRMstarkConfigDefault']"
+          value: ['SBLkConfigDefault', 'ESTkConfigDefault', 'LBKPIECEkConfigDefault', 'BKPIECEkConfigDefault', 'KPIECEkConfigDefault', 'RRTkConfigDefault', 'RRTConnectkConfigDefault', 'RRTstarkConfigDefault', 'TRRTkConfigDefault', 'PRMkConfigDefault', 'PRMstarkConfigDefault']
         "ompl.arm.projection_evaluator":
           type: String
           value: "joints(shoulder_pan_joint,shoulder_lift_joint)"
@@ -277,7 +277,7 @@ move_group:
           value: "default_planner_request_adapters/FixWorkspaceBounds default_planner_request_adapters/FixStartStateBounds default_planner_request_adapters/FixStartStateCollision default_planner_request_adapters/FixStartStatePathConstraints"
         "planning_pipelines":
           type: Array [String]
-          value: "['ompl', 'pilz_industrial_motion_planner', 'chomp']"
+          value: ['ompl', 'pilz_industrial_motion_planner', 'chomp']
         "publish_geometry_updates":
           type: Boolean
           value: True
@@ -303,7 +303,7 @@ move_group:
           value: "kdl_kinematics_plugin/KDLKinematicsPlugin"
         "robot_description_kinematics.arm.kinematics_solver_ik_links":
           type: Array [String]
-          value: "None"
+          value: ['']
         "robot_description_kinematics.arm.kinematics_solver_search_resolution":
           type: Double
           value: 0.005
@@ -315,7 +315,7 @@ move_group:
           value: "None"
         "robot_description_kinematics.hand.kinematics_solver_ik_links":
           type: Array [String]
-          value: "None"
+          value: ['']
         "robot_description_kinematics.hand.kinematics_solver_search_resolution":
           type: Double
           value: None

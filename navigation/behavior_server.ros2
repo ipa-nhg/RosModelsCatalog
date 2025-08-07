@@ -43,7 +43,7 @@ behavior_server:
           value: "nav2_behaviors/BackUp"
         "behavior_plugins":
           type: Array [String]
-          value: "['spin', 'backup', 'drive_on_heading', 'wait']"
+          value: ['spin', 'backup', 'drive_on_heading', 'wait']
         "costmap_topic":
           type: String
           value: "local_costmap/costmap_raw"

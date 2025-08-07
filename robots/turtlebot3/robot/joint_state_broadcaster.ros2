@@ -12,13 +12,13 @@ joint_state_broadcaster:
       parameters:
         "extra_joints":
           type: Array [String]
-          value: "[]"
+          value: ['']
         "interfaces":
           type: Array [String]
-          value: "[]"
+          value: ['']
         "joints":
           type: Array [String]
-          value: "[]"
+          value: ['']
         "map_interface_to_joint_state.effort":
           type: String
           value: "effort"

@@ -142,7 +142,7 @@ controller_server:
           value: 0.025
         "FollowPath.critics":
           type: Array [String]
-          value: "['RotateToGoal', 'Oscillation', 'BaseObstacle', 'GoalAlign', 'PathAlign', 'PathDist', 'GoalDist']"
+          value: ['RotateToGoal', 'Oscillation', 'BaseObstacle', 'GoalAlign', 'PathAlign', 'PathDist', 'GoalDist']
         "FollowPath.debug_trajectory_details":
           type: Boolean
           value: True
@@ -157,7 +157,7 @@ controller_server:
           value: 0.0
         "FollowPath.default_critic_namespaces":
           type: Array [String]
-          value: "[]"
+          value: ['']
         "FollowPath.discretize_by_time":
           type: Boolean
           value: False
@@ -262,7 +262,7 @@ controller_server:
           value: 10.0
         "controller_plugins":
           type: Array [String]
-          value: "['FollowPath']"
+          value: ['FollowPath']
         "failure_tolerance":
           type: Double
           value: 0.3
@@ -280,7 +280,7 @@ controller_server:
           value: 0.25
         "goal_checker_plugins":
           type: Array [String]
-          value: "['general_goal_checker']"
+          value: ['general_goal_checker']
         "min_theta_velocity_threshold":
           type: Double
           value: 0.001

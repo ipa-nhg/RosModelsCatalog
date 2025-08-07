@@ -67,7 +67,7 @@ smoother_server:
           value: 0.3
         "smoother_plugins":
           type: Array [String]
-          value: "['simple_smoother']"
+          value: ['simple_smoother']
         "transform_tolerance":
           type: Double
           value: 0.1
